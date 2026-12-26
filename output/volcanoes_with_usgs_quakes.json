@@ -1,0 +1,335 @@
+{
+  "Shiretoko-Iozan": {
+    "status": "unresolved"
+  },
+  "Rausudake": {
+    "usgs_weighted_activity": 0.0018375410400920827
+  },
+  "Tenchozan": {
+    "status": "unresolved"
+  },
+  "Mashu": {
+    "usgs_weighted_activity": 0.0027360749922501256
+  },
+  "Atosanupuri": {
+    "usgs_weighted_activity": 0.0024013003648026745
+  },
+  "Oakandake": {
+    "usgs_weighted_activity": 0.0028259508969850303
+  },
+  "Meakandake": {
+    "usgs_weighted_activity": 0.0029957350759604495
+  },
+  "Maruyama": {
+    "usgs_weighted_activity": 0.001196865927062313
+  },
+  "Taisetsuzan": {
+    "status": "unresolved"
+  },
+  "Tokachidake": {
+    "usgs_weighted_activity": 0.002616915177720825
+  },
+  "Rishirizan": {
+    "status": "unresolved"
+  },
+  "Tarumaesan": {
+    "usgs_weighted_activity": 0.003152986484313412
+  },
+  "Eniwadake": {
+    "usgs_weighted_activity": 0.0027021905149992097
+  },
+  "Kuttara": {
+    "status": "unresolved"
+  },
+  "Usuzan": {
+    "usgs_weighted_activity": 0.002224640327783227
+  },
+  "Yoteisan": {
+    "status": "unresolved"
+  },
+  "Niseko": {
+    "usgs_weighted_activity": 0.0021776178558243543
+  },
+  "Hokkaido-Komagatake": {
+    "status": "unresolved"
+  },
+  "Esan": {
+    "usgs_weighted_activity": 0.00014292837918923
+  },
+  "Oshima-Oshima": {
+    "status": "unresolved"
+  },
+  "Osorezan": {
+    "status": "unresolved"
+  },
+  "Iwakisan": {
+    "usgs_weighted_activity": 0.004605771191585023
+  },
+  "Hakkodasan": {
+    "usgs_weighted_activity": 0.007683271360542372
+  },
+  "Towada": {
+    "usgs_weighted_activity": 0.01030707407933516
+  },
+  "Akita-Yakeyama": {
+    "status": "unresolved"
+  },
+  "Hachimantai": {
+    "usgs_weighted_activity": 0.009958163398825583
+  },
+  "Iwatesan": {
+    "usgs_weighted_activity": 0.00827482580098339
+  },
+  "Akita-Komagatake": {
+    "status": "unresolved"
+  },
+  "Chokaisan": {
+    "usgs_weighted_activity": 0.0032514384678245523
+  },
+  "Kurikomayama": {
+    "status": "unresolved"
+  },
+  "Naruko": {
+    "usgs_weighted_activity": 0.005312792165141422
+  },
+  "Hijiori": {
+    "status": "unresolved"
+  },
+  "Zaozan(Zaosan)": {
+    "usgs_weighted_activity": 0.004140750464378803
+  },
+  "Azumayama": {
+    "status": "unresolved"
+  },
+  "Adatarayama": {
+    "usgs_weighted_activity": 0.003321756962279826
+  },
+  "Bandaisan": {
+    "usgs_weighted_activity": 0.003082140972141589
+  },
+  "Numazawa": {
+    "usgs_weighted_activity": 0.0028908175503545358
+  },
+  "Hiuchigatake": {
+    "usgs_weighted_activity": 0.0057118418918186845
+  },
+  "Nasudake": {
+    "usgs_weighted_activity": 0.0032798713781780177
+  },
+  "Takaharayama": {
+    "status": "unresolved"
+  },
+  "Nantaisan": {
+    "status": "unresolved"
+  },
+  "Nikko-Shiranesan": {
+    "usgs_weighted_activity": 0.003016931703070355
+  },
+  "Akagisan": {
+    "status": "unresolved"
+  },
+  "Harunasan": {
+    "usgs_weighted_activity": 0.0028274802214355286
+  },
+  "Kusatsu-Shiranesan": {
+    "usgs_weighted_activity": 0.003016931703070355
+  },
+  "Asamayama": {
+    "usgs_weighted_activity": 0.002866840177969306
+  },
+  "Yokodake": {
+    "usgs_weighted_activity": 0.00257830053983228
+  },
+  "Niigata-Yakeyama": {
+    "status": "unresolved"
+  },
+  "Myokosan": {
+    "usgs_weighted_activity": 0.005223225256365668
+  },
+  "Midagahara": {
+    "status": "unresolved"
+  },
+  "Yakedake": {
+    "usgs_weighted_activity": 0.003323989644184906
+  },
+  "Akandanayama": {
+    "status": "unresolved"
+  },
+  "Norikuradake": {
+    "usgs_weighted_activity": 0.003082357192334675
+  },
+  "Ontakesan": {
+    "usgs_weighted_activity": 0.007090349303562057
+  },
+  "Hakusan": {
+    "usgs_weighted_activity": 0.0018347472496181528
+  },
+  "Fujisan": {
+    "usgs_weighted_activity": 0.0022077450208740344
+  },
+  "Hakoneyama": {
+    "status": "unresolved"
+  },
+  "Izu-Tobu Volcanoes": {
+    "status": "unresolved"
+  },
+  "Izu-Oshima": {
+    "status": "unresolved"
+  },
+  "Toshima": {
+    "usgs_weighted_activity": 0.006861626704424204
+  },
+  "Niijima": {
+    "usgs_weighted_activity": 0.001421980696002432
+  },
+  "Kozushima": {
+    "usgs_weighted_activity": 0.0013752736530291366
+  },
+  "Miyakejima": {
+    "usgs_weighted_activity": 0.0017701148806371272
+  },
+  "Mikurajima": {
+    "usgs_weighted_activity": 0.0018798435259719686
+  },
+  "Hachijojima": {
+    "usgs_weighted_activity": 0.0017861975769485935
+  },
+  "Aogashima": {
+    "usgs_weighted_activity": 0.0023446348194098143
+  },
+  "Beyonesu(Bayonnaise)Rocks": {
+    "status": "unresolved"
+  },
+  "Sumisujima(Smith Rocks)": {
+    "usgs_weighted_activity": 0.09913188762247858
+  },
+  "Izu-Torishima": {
+    "status": "unresolved"
+  },
+  "Sofugan": {
+    "status": "unresolved"
+  },
+  "Nishinoshima": {
+    "usgs_weighted_activity": 0.0008740236230578214
+  },
+  "Kaikata Seamount": {
+    "status": "unresolved"
+  },
+  "Kaitoku Seamount": {
+    "status": "unresolved"
+  },
+  "Funka Asane": {
+    "status": "unresolved"
+  },
+  "Ioto": {
+    "usgs_weighted_activity": 0.0005221366770439876
+  },
+  "Kita-Fukutokutai": {
+    "status": "unresolved"
+  },
+  "Fukutoku-Oka-no-Ba": {
+    "status": "unresolved"
+  },
+  "Minami-Hiyoshi Seamount": {
+    "status": "unresolved"
+  },
+  "Nikko Seamount": {
+    "status": "unresolved"
+  },
+  "Sanbesan": {
+    "usgs_weighted_activity": 0.002407777822513145
+  },
+  "Abu Volcanoes": {
+    "status": "unresolved"
+  },
+  "Tsurumidake and Garandake": {
+    "status": "unresolved"
+  },
+  "Yufudake": {
+    "usgs_weighted_activity": 0.002942367759703351
+  },
+  "Kujusan": {
+    "usgs_weighted_activity": 0.00366659232604289
+  },
+  "Asosan": {
+    "status": "unresolved"
+  },
+  "Unzendake": {
+    "usgs_weighted_activity": 0.008438259006376599
+  },
+  "Fukue Volcanoes": {
+    "status": "unresolved"
+  },
+  "Kirishimayama": {
+    "status": "unresolved"
+  },
+  "Yonemaru and Sumiyoshiike": {
+    "status": "unresolved"
+  },
+  "Wakamiko": {
+    "usgs_weighted_activity": 0.0023234805348661272
+  },
+  "Sakurajima": {
+    "usgs_weighted_activity": 0.007090349303562057
+  },
+  "Ikeda and Yamagawa": {
+    "status": "unresolved"
+  },
+  "Kaimondake": {
+    "status": "unresolved"
+  },
+  "Satsuma-Iojima": {
+    "usgs_weighted_activity": 0.005931576564452243
+  },
+  "Kuchinoerabujima": {
+    "usgs_weighted_activity": 0.004374529477830018
+  },
+  "Kuchinoshima": {
+    "status": "unresolved"
+  },
+  "Nakanoshima": {
+    "usgs_weighted_activity": 0.006343445267960238
+  },
+  "Suwanosejima": {
+    "usgs_weighted_activity": 0.01470944791504341
+  },
+  "Io-Torishima": {
+    "status": "unresolved"
+  },
+  "Submarine Volcano NNE of Iriomotejima": {
+    "status": "unresolved"
+  },
+  "Moyorodake": {
+    "status": "unresolved"
+  },
+  "Chirippusan": {
+    "status": "unresolved"
+  },
+  "Sashiusudake": {
+    "status": "unresolved"
+  },
+  "Odamoisan": {
+    "status": "unresolved"
+  },
+  "Etorofu-Yakeyama": {
+    "status": "unresolved"
+  },
+  "Etorofu-Atosanupuri": {
+    "status": "unresolved"
+  },
+  "Berutarubesan": {
+    "status": "unresolved"
+  },
+  "Ruruidake": {
+    "status": "unresolved"
+  },
+  "Chachadake": {
+    "status": "unresolved"
+  },
+  "Raususan": {
+    "status": "unresolved"
+  },
+  "Tomariyama": {
+    "status": "unresolved"
+  }
+}

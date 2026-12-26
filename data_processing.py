@@ -22,7 +22,7 @@ def match_status_info(name_norm, status_rows):
         if item["match_key_norm"] in name_norm:
             return pd.Series([item["jma_level_text"], item["latest_update_date"]])
 
-    return pd.Series(["0", pd.NaT])
+    return pd.Series([pd.NA, pd.NaT])
 
 def load_jma_data(data_dir):
     text = (data_dir / "jma_volcanoes.txt").read_text(

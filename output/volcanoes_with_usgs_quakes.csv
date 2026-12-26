@@ -1,0 +1,112 @@
+jma_number,japanese_name,english_name,name_norm,jma_level_text,latest_update_date,jma_level_num,geocode_query,lat,lon,display_name,country,query_used,usgs_quake_count,usgs_max_mag,usgs_mean_mag,usgs_days_since_last_quake,usgs_min_distance_km,usgs_weighted_activity
+1,知床硫黄山,Shiretoko-Iozan,shiretoko iozan,,,,"Shiretoko Iozan, Japan",,,,,,,,,,,
+2,羅臼岳,Rausudake,rausudake,,,,"Mount Rausu, Japan",44.07552,145.12215,Rausu Dake,Japan,"Rausu-dake, Japan",10.0,7.1,5.92,8.39974778949074,132.80512366200318,0.0018375410400920827
+3,天頂山,Tenchozan,tenchozan,,,,"Tenchozan, Japan",,,,,,,,,,,
+4,摩周,Mashu,mashu,,,,"Lake Mashu caldera, Japan",43.50313,144.45113,Mashū,Japan,"Mashu, Japan",10.0,7.1,5.9399999999999995,8.399755293564816,91.75747848718581,0.0027360749922501256
+5,アトサヌプリ,Atosanupuri,atosanupuri,,,,"Mount Io, Hokkaido, Japan",43.61034,144.43846,Mount Iō,Japan,"Mount Io, Hokkaido, Japan",10.0,7.1,5.9399999999999995,8.399762699756945,102.30534124883424,0.0024013003648026745
+6,雄阿寒岳,Oakandake,oakandake,,,,"Mount Oakan, Japan",43.45275,144.16083,Oakan Dake,Japan,"Oakan-dake, Japan",15.0,7.1,5.926666666666667,8.399774131435185,103.02334070137707,0.0028259508969850303
+7,雌阿寒岳,Meakandake,meakandake,2,2025-09-15 15:20:00,2.0,"Mount Meakan, Japan",43.38617,144.00893,Mount Meakan,Japan,"Mount Meakan, Japan",17.0,7.1,5.958823529411766,8.399781391064815,107.96719061398859,0.0029957350759604495
+8,丸山,Maruyama,maruyama,,,,"Maruyama volcano, Japan",34.31667,132.68333,Maruyama,Japan,"Maruyama, Japan",7.0,6.8,6.057142857142856,151.59853083008102,122.17655434290644,0.001196865927062313
+9,大雪山,Taisetsuzan,taisetsuzan,,,,"Daisetsuzan volcanic group, Japan",,,,,,,,,,,
+10,十勝岳,Tokachidake,tokachidake,,,,"Mount Tokachi, Japan",43.41667,142.68333,Mount Tokachi,Japan,"Mount Tokachi, Japan",18.0,7.6,5.938888888888888,125.36499491438657,82.83554541363362,0.002616915177720825
+11,利尻山,Rishirizan,rishirizan,,,,"Mount Rishiri, Japan",,,,,,,,,,,
+12,樽前山,Tarumaesan,tarumaesan,,,,"Mount Tarumae, Japan",42.68333,141.38333,Mount Tarumae,Japan,"Mount Tarumae, Japan",20.0,7.6,6.014999999999999,125.36500276159721,110.37354295869228,0.003152986484313412
+13,恵庭岳,Eniwadake,eniwadake,,,,"Mount Eniwa, Japan",42.78333,141.28333,Mount Eniwa,Japan,"Mount Eniwa, Japan",18.0,7.6,6.044444444444444,125.36501023364583,111.30685689678187,0.0027021905149992097
+14,倶多楽,Kuttara,kuttara,,,,"Kuttara caldera, Japan",,,,,,,,,,,
+15,有珠山,Usuzan,usuzan,,,,"Mount Usu, Japan",42.8,140.85,Mount Usu,Japan,"Mount Usu, Japan",14.0,7.6,6.014285714285713,125.36502108033565,90.87500743041278,0.002224640327783227
+16,羊蹄山,Yoteisan,yoteisan,,,,"Mount Yotei, Japan",,,,,,,,,,,
+17,ニセコ,Niseko,niseko,,,,"Niseko volcanic group, Japan",42.80894,140.68596,Niseko,Japan,"Niseko, Japan",14.0,7.6,6.014285714285713,125.36503206929399,86.04295862254624,0.0021776178558243543
+18,北海道駒ヶ岳,Hokkaido-Komagatake,hokkaido komagatake,,,,"Hokkaido Komagatake, Japan",,,,,,,,,,,
+19,恵山,Esan,esan,,,,"Mount Esan, Japan",45.31667,142.18333,Esanbe,Japan,"Esan, Japan",2.0,6.5,6.2,244.08793355239587,291.7268178857973,0.00014292837918923
+20,渡島大島,Oshima-Oshima,oshima oshima,,,,"Oshima Oshima, Japan",,,,,,,,,,,
+21,恐山,Osorezan,osorezan,,,,"Mount Osore, Japan",,,,,,,,,,,
+22,岩木山,Iwakisan,iwakisan,,,,"Mount Iwaki, Japan",40.61519,140.30345,Iwaki San Sōgō Kōen,Japan,"Iwaki-san, Japan",36.0,7.6,6.002777777777778,125.36505439475694,129.275197186624,0.004605771191585023
+23,八甲田山,Hakkodasan,hakkodasan,,,,"Hakkoda Mountains, Japan",40.65721,140.8867,Hakkōda San,Japan,"Hakkoda-san, Japan",38.0,7.6,5.994736842105263,125.36506622209492,89.37063414927292,0.007683271360542372
+24,十和田,Towada,towada,,,,"Towada volcano, Japan",37.24269,140.84831,Towada,Japan,"Towada, Japan",15.0,6.7,5.786666666666666,47.7345257141088,30.136842916216647,0.01030707407933516
+25,秋田焼山,Akita-Yakeyama,akita yakeyama,,,,"Akita Yakeyama, Japan",,,,,,,,,,,
+26,八幡平,Hachimantai,hachimantai,,,,"Hachimantai volcano, Japan",39.89979,141.12988,Hachimantai,Japan,"Hachimantai, Japan",40.0,7.6,5.987500000000001,122.1311950740625,55.479818803455515,0.009958163398825583
+27,岩手山,Iwatesan,iwatesan,2,2024-10-02 15:00:00,2.0,"Mount Iwate, Japan",39.85043,141.00117,Iwate San,Japan,"Iwate-san, Japan",38.0,7.6,6.002631578947369,125.36510091894675,67.74542088880094,0.00827482580098339
+28,秋田駒ヶ岳,Akita-Komagatake,akita komagatake,,,,"Akita Komagatake, Japan",,,,,,,,,,,
+29,鳥海山,Chokaisan,chokaisan,,,,"Mount Chokai, Japan",39.10236,140.04573,Mount Chōkai,Japan,"Mount Chokai, Japan",33.0,7.6,5.96969696969697,140.18935166711805,153.87833664745227,0.0032514384678245523
+30,栗駒山,Kurikomayama,kurikomayama,,,,"Mount Kurikoma, Japan",,,,,,,,,,,
+31,鳴子,Naruko,naruko,,,,"Naruko volcano, Japan",38.75463,140.70485,Naruko Dam,Japan,"Naruko, Japan",36.0,7.6,5.972222222222222,47.73456920978009,86.74516999544414,0.005312792165141422
+32,肘折,Hijiori,hijiori,,,,"Hijiori caldera, Japan",,,,,,,,,,,
+33,蔵王山,Zaozan(Zaosan),zaozan zaosan,,,,"Mount Zao, Japan",38.13333,140.43333,Mount Zaō,Japan,"Mount Zao, Japan",33.0,7.5,5.909090909090908,47.734577240428244,115.29451265671946,0.004140750464378803
+34,吾妻山,Azumayama,azumayama,,,,"Azuma volcano, Japan",,,,,,,,,,,
+35,安達太良山,Adatarayama,adatarayama,,,,"Mount Adatara, Japan",37.6213,140.2888,Mount Adatara,Japan,"Mount Adatara, Japan",18.0,7.5,5.844444444444445,47.73458462800926,94.97852932012339,0.003321756962279826
+36,磐梯山,Bandaisan,bandaisan,,,,"Mount Bandai, Japan",37.60079,140.07181,Mount Bandai,Japan,"Mount Bandai, Japan",20.0,7.5,5.85,47.73459598403935,109.32559410903391,0.003082140972141589
+37,沼沢,Numazawa,numazawa,,,,"Numazawa volcano, Japan",37.44814,139.58849,Numazawa,Japan,"Numazawa, Japan",21.0,7.5,5.8619047619047615,47.73460351681713,141.73994230224193,0.0028908175503545358
+38,燧ヶ岳,Hiuchigatake,hiuchigatake,,,,"Mount Hiuchi, Japan",36.92214,138.0672,Mount Hiuchi,Japan,"Mount Hiuchi, Japan",14.0,7.5,5.864285714285715,49.26814576430556,88.31763509997596,0.0057118418918186845
+39,那須岳,Nasudake,nasudake,,,,"Mount Nasu, Japan",37.11667,139.95,Mount Nasu,Japan,"Mount Nasu, Japan",20.0,7.5,5.85,47.73462255928241,104.10595982817462,0.0032798713781780177
+40,高原山,Takaharayama,takaharayama,,,,"Takahara volcano, Japan",,,,,,,,,,,
+41,男体山,Nantaisan,nantaisan,,,,"Mount Nantai, Japan",,,,,,,,,,,
+42,日光白根山,Nikko-Shiranesan,nikko shiranesan,,,,"Mount Nikko Shirane, Japan",36.7991,139.37617,Mount Nikkō-Shirane,Japan,"Mount Nikko Shirane, Japan",20.0,7.5,5.8149999999999995,47.734633623090275,120.18159682069708,0.003016931703070355
+43,赤城山,Akagisan,akagisan,,,,"Mount Akagi, Japan",,,,,,,,,,,
+44,榛名山,Harunasan,harunasan,,,,"Mount Haruna, Japan",36.46667,138.86667,Mount Haruna,Japan,"Mount Haruna, Japan",18.0,7.5,5.85,47.73464539679398,130.5571445595385,0.0028274802214355286
+45,草津白根山,Kusatsu-Shiranesan,kusatsu shiranesan,2,2025-08-04 05:50:00,2.0,"Mount Kusatsu-Shirane, Japan",36.7991,139.37617,Mount Nikkō-Shirane,Japan,Shirane-san,20.0,7.5,5.8149999999999995,47.73465315775463,120.18159682069708,0.003016931703070355
+46,浅間山,Asamayama,asamayama,2,2023-03-23 15:30:00,2.0,"Mount Asama, Japan",36.40643,138.52005,Mount Asama,Japan,"Mount Asama, Japan",17.0,7.5,5.8352941176470585,47.73466456726852,156.31574975256927,0.002866840177969306
+47,横岳,Yokodake,yokodake,,,,"Mount Yoko, Japan",36.08777,138.3202,Mount Yoko,Japan,"Mount Yoko, Japan",17.0,7.5,5.841176470588235,47.73467216026621,147.63814796893095,0.00257830053983228
+48,新潟焼山,Niigata-Yakeyama,niigata yakeyama,,,,"Niigata Yakeyama, Japan",,,,,,,,,,,
+49,妙高山,Myokosan,myokosan,,,,"Mount Myoko, Japan",36.8917,138.11359,Mount Myōkō,Japan,"Mount Myoko, Japan",14.0,7.5,5.864285714285715,49.26821405684028,93.59024955213323,0.005223225256365668
+50,弥陀ヶ原,Midagahara,midagahara,,,,"Midagahara volcano, Japan",,,,,,,,,,,
+51,焼岳,Yakedake,yakedake,1,2026-03-04 14:00:00,1.0,"Mount Yake, Japan",36.2271,137.58711,Mount Yake,Japan,"Mount Yake, Japan",15.0,7.5,5.88,49.26822520857639,126.65132561813847,0.003323989644184906
+52,アカンダナ山,Akandanayama,akandanayama,,,,"Akandana volcano, Japan",,,,,,,,,,,
+53,乗鞍岳,Norikuradake,norikuradake,,,,"Mount Norikura, Japan",36.10959,137.54883,Mount Norikura,Japan,"Mount Norikura, Japan",16.0,7.5,5.875,49.26823311296296,134.06507487076846,0.003082357192334675
+54,御嶽山,Ontakesan,ontakesan,,,,"Mount Ontake, Japan",31.59184,130.65637,Sakurajima,Japan,"Mount Ontake, Japan",16.0,7.1,5.9375,151.5988084242014,54.39853963786799,0.007090349303562057
+55,白山,Hakusan,hakusan,,,,"Mount Haku, Japan",43.66042,142.90604,Mount Hakuun,Japan,"Mount Haku, Japan",15.0,6.6,5.846666666666667,125.36527132130786,107.7747956845709,0.0018347472496181528
+56,富士山,Fujisan,fujisan,,,,"Mount Fuji, Japan",35.29677,138.8681,Fujisan Jukū no Mori,Japan,"Fujisan, Japan",18.0,7.5,5.822222222222221,47.73472737893519,124.95429776584389,0.0022077450208740344
+57,箱根山,Hakoneyama,hakoneyama,,,,"Hakone volcano, Japan",,,,,,,,,,,
+58,伊豆東部火山群,Izu-Tobu Volcanoes,izu tobu volcanoes,,,,"Izu Tobu volcanic group, Japan",,,,,,,,,,,
+59,伊豆大島,Izu-Oshima,izu oshima,,,,"Izu Oshima, Japan",,,,,,,,,,,
+60,利島,Toshima,toshima,,,,"Toshima, Japan",35.76126,139.7449,Toshima City,Japan,"Toshima, Japan",17.0,7.5,5.829411764705882,47.73473462795139,40.65011896792094,0.006861626704424204
+61,新島,Niijima,niijima,,,,"Niijima, Japan",34.36944,139.2689,Niijima Airport,Japan,"Niijima, Japan",10.0,6.1,5.709999999999999,49.26828000125,131.14758957896936,0.001421980696002432
+62,神津島,Kozushima,kozushima,,,,"Kozushima, Japan",34.2,139.13333,Kōzushima,Japan,"Kozushima, Japan",10.0,6.1,5.720000000000001,49.268287335972225,129.80774042263488,0.0013752736530291366
+63,三宅島,Miyakejima,miyakejima,,,,"Miyakejima, Japan",34.07361,139.56029,Miyakejima Airport,Japan,"Miyakejima, Japan",12.0,6.1,5.691666666666666,49.26829472851852,89.47586507814198,0.0017701148806371272
+64,御蔵島,Mikurajima,mikurajima,,,,"Mikurajima, Japan",33.88333,139.6,Sato,Japan,"Mikurajima, Japan",10.0,6.1,5.700000000000001,49.268302531516206,75.01912232167476,0.0018798435259719686
+65,八丈島,Hachijojima,hachijojima,,,,"Hachijojima, Japan",33.11166,139.79453,Hachijojima Island,Japan,"Hachijojima, Japan",8.0,6.0,5.6375,49.26831316939815,71.43032125653832,0.0017861975769485935
+66,青ヶ島,Aogashima,aogashima,,,,"Aogashima, Japan",32.46646,139.7633,Aogashima,Japan,"Aogashima, Japan",20.0,6.1,5.72,56.01106793528935,109.91360244748084,0.0023446348194098143
+67,ベヨネース列岩,Beyonesu(Bayonnaise)Rocks,beyonesu bayonnaise rocks,3,2023-01-26 19:30:00,3.0,"Bayonnaise Rocks, Japan",,,,,,,,,,,
+68,須美寿島,Sumisujima(Smith Rocks),sumisujima smith rocks,3,2024-09-19 11:00:00,3.0,"Smith Rocks, Japan",31.43885,140.05077,Sumisu Jima,Japan,"Sumisu-jima, Japan",19.0,6.1,5.705263157894737,208.78922548569446,7.582404437810923,0.09913188762247858
+69,伊豆鳥島,Izu-Torishima,izu torishima,,,,"Izu Torishima, Japan",,,,,,,,,,,
+70,孀婦岩,Sofugan,sofugan,,,,"Sofugan, Japan",,,,,,,,,,,
+71,西之島,Nishinoshima,nishinoshima,3,2020-12-18 14:00:00,3.0,"Nishinoshima, Japan",36.08333,133.0,Nishino Shima,Japan,Nishino Shima,1.0,5.7,5.7,354.8834754367361,80.7500022369196,0.0008740236230578214
+72,海形海山,Kaikata Seamount,kaikata seamount,,,,"Kaikata Seamount, Japan",,,,,,,,,,,
+73,海徳海山,Kaitoku Seamount,kaitoku seamount,,,,"Kaitoku Seamount, Japan",,,,,,,,,,,
+74,噴火浅根,Funka Asane,funka asane,,,,"Funka Asane, Japan",,,,,,,,,,,
+75,硫黄島,Ioto,ioto,2,2007-12-01 10:01:00,2.0,"Ioto, Japan",24.7858,141.31627,Iwo Jima,Japan,"Iwo Jima, Japan",4.0,6.1,5.7749999999999995,133.1239906084259,169.8369513995268,0.0005221366770439876
+76,北福徳堆,Kita-Fukutokutai,kita fukutokutai,,,,"Kita Fukutokutai, Japan",,,,,,,,,,,
+77,福徳岡ノ場,Fukutoku-Oka-no-Ba,fukutoku oka no ba,3,2021-08-16 14:00:00,3.0,"Fukutoku Oka no Ba, Japan",,,,,,,,,,,
+78,南日吉海山,Minami-Hiyoshi Seamount,minami hiyoshi seamount,,,,"Minami Hiyoshi Seamount, Japan",,,,,,,,,,,
+79,日光海山,Nikko Seamount,nikko seamount,,,,"Nikko Seamount, Japan",,,,,,,,,,,
+80,三瓶山,Sanbesan,sanbesan,,,,"Mount Sanbe, Japan",35.13895,132.62164,Sanbe San,Japan,"Sanbe-san, Japan",3.0,6.3,5.8999999999999995,238.54329866412036,50.89576736719972,0.002407777822513145
+81,阿武火山群,Abu Volcanoes,abu volcanoes,,,,"Abu volcanic group, Japan",,,,,,,,,,,
+82,鶴見岳・伽藍岳,Tsurumidake and Garandake,tsurumidake and garandake,,,,"Tsurumidake and Garandake, Japan",,,,,,,,,,,
+83,由布岳,Yufudake,yufudake,,,,"Mount Yufu, Japan",33.28288,131.39027,Mount Yufu,Japan,"Mount Yufu, Japan",10.0,7.1,6.089999999999999,151.59893932194444,90.66787063881588,0.002942367759703351
+84,九重山,Kujusan,kujusan,,,,"Kuju Mountains, Japan",33.08333,131.25,Mount Kujū,Japan,"Mount Kuju, Japan",9.0,7.1,6.133333333333333,151.5989505250926,75.61218770059186,0.00366659232604289
+85,阿蘇山,Asosan,asosan,,,,"Mount Aso, Japan",,,,,,,,,,,
+86,雲仙岳,Unzendake,unzendake,,,,"Mount Unzen, Japan",32.75,130.28333,Mount Unzen,Japan,"Mount Unzen, Japan",9.0,7.1,6.133333333333333,151.59896058783565,38.20706533650217,0.008438259006376599
+87,福江火山群,Fukue Volcanoes,fukue volcanoes,,,,"Fukue volcanic group, Japan",,,,,,,,,,,
+88,霧島山,Kirishimayama,kirishimayama,2,2025-10-17 11:00:00,2.0,"Mount Kirishima, Japan",,,,,,,,,,,
+89,米丸・住吉池,Yonemaru and Sumiyoshiike,yonemaru and sumiyoshiike,,,,"Yonemaru and Sumiyoshiike, Japan",,,,,,,,,,,
+90,若尊,Wakamiko,wakamiko,,,,"Wakamiko caldera, Japan",35.78333,138.41667,Wakamiko,Japan,"Wakamiko, Japan",17.0,7.5,5.841176470588235,47.73487281484954,123.69070257127257,0.0023234805348661272
+91,桜島,Sakurajima,sakurajima,3,2022-07-27 20:00:00,3.0,"Sakurajima, Japan",31.59184,130.65637,Sakurajima,Japan,"Sakurajima, Japan",16.0,7.1,5.9375,151.59898330729166,54.39853963786799,0.007090349303562057
+92,池田・山川,Ikeda and Yamagawa,ikeda and yamagawa,,,,"Ikeda and Yamagawa, Japan",,,,,,,,,,,
+93,開聞岳,Kaimondake,kaimondake,,,,"Mount Kaimon, Japan",,,,,,,,,,,
+94,薩摩硫黄島,Satsuma-Iojima,satsuma iojima,2,2021-03-08 14:00:00,2.0,"Satsuma Iojima, Japan",30.78444,130.27083,Mishimamura Satsuma Iojima,Japan,"Satsuma-Iojima, Japan",18.0,7.1,5.872222222222223,151.59899427180557,44.59551283689636,0.005931576564452243
+95,口永良部島,Kuchinoerabujima,kuchinoerabujima,,,,"Kuchinoerabujima, Japan",30.45814,130.2158,Kuchinoerabu-jima,Japan,"Kuchinoerabu-jima, Japan",18.0,7.1,5.872222222222223,151.59900578665508,79.09184417774671,0.004374529477830018
+96,口之島,Kuchinoshima,kuchinoshima,,,,"Kuchinoshima, Japan",,,,,,,,,,,
+97,中之島,Nakanoshima,nakanoshima,,,,"Nakanoshima, Tokara Islands, Japan",29.86667,129.86667,Nakanoshima,Japan,"Nakanoshima, Japan",18.0,7.1,5.822222222222222,151.59901736744214,62.470457454118005,0.006343445267960238
+98,諏訪之瀬島,Suwanosejima,suwanosejima,2,2024-03-27 11:00:00,2.0,"Suwanosejima, Japan",29.60639,129.70168,Suwanosejima,Japan,"Suwanosejima, Japan",15.0,7.1,5.793333333333334,220.82275508417825,29.45655060137347,0.01470944791504341
+99,硫黄鳥島,Io-Torishima,io torishima,,,,"Io Torishima, Japan",,,,,,,,,,,
+100,西表島北北東 海底火山,Submarine Volcano NNE of Iriomotejima,submarine volcano nne of iriomotejima,,,,"Submarine volcano northeast of Iriomotejima, Japan",,,,,,,,,,,
+101,茂世路岳,Moyorodake,moyorodake,,,,"Moyorodake, Japan",,,,,,,,,,,
+102,散布山,Chirippusan,chirippusan,,,,"Chirippusan, Japan",,,,,,,,,,,
+103,指臼岳,Sashiusudake,sashiusudake,,,,"Sashiusudake, Japan",,,,,,,,,,,
+104,小田萌山,Odamoisan,odamoisan,,,,"Odamoisan, Japan",,,,,,,,,,,
+105,択捉焼山,Etorofu-Yakeyama,etorofu yakeyama,,,,"Etorofu Yakeyama, Japan",,,,,,,,,,,
+106,択捉阿登佐岳,Etorofu-Atosanupuri,etorofu atosanupuri,,,,"Etorofu Atosanupuri, Japan",,,,,,,,,,,
+107,ベルタルベ山,Berutarubesan,berutarubesan,,,,"Berutarubesan, Japan",,,,,,,,,,,
+108,ルルイ岳,Ruruidake,ruruidake,,,,"Ruruidake, Japan",,,,,,,,,,,
+109,爺爺岳,Chachadake,chachadake,,,,"Chachadake, Japan",,,,,,,,,,,
+110,羅臼山,Raususan,raususan,,,,"Raususan, Japan",,,,,,,,,,,
+111,泊山,Tomariyama,tomariyama,,,,"Tomariyama, Japan",,,,,,,,,,,

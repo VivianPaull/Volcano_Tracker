@@ -72,7 +72,9 @@ def get_usgs_nearby_quakes(lat, lon, radius_km=300, days_back=1200, min_mag=5.5)
 
             mags.append(mag)
             distances.append(d)
-            weighted_score += mag / ((d) ** 2)
+            
+            SOFTENING_KM = 1.0
+            weighted_score += mag / (d**2 + SOFTENING_KM**2)
 
             if time_ms is not None:
                 quake_times.append(pd.to_datetime(time_ms, unit="ms", utc=True))
