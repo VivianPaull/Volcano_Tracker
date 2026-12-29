@@ -47,7 +47,7 @@ Where:
 - $\epsilon$ is a numerical softening parameter of 1 km, preventing division by zero.
 - $N$ is the number of earthquakes satisfying the query parameters.
 
-This metric is intended for exploratory analysis and has not been validated as a physical model of volcanic activity or eruption probability.
+This metric is intended for exploratory analysis and has not been validated as a physical model of volcanic activity or eruption probability. This is conceptually derived from the inverse-square law.
 
 ## Project Structure
 
